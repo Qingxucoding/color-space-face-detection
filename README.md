@@ -2,22 +2,21 @@
 
 使用 Python 和 OpenCV 从静态图像中定位候选人脸区域。项目对比 YCbCr、HSV 和双掩码取交集三种方案，用框选结果观察不同处理方式下的候选区域。
 
-## 三种方法的结果对照
+## 检测结果
 
-每行对比同一张输入图。绿线取自历史输出相对于原图新增的候选框像素。浅色底板保留原图宽高比，原始人像及背景已去除。
+以下六张图展示 YCbCr 与 HSV 双掩码融合的检测结果。绿框标出人脸候选区域。
 
-![img3、img6、img11 在 YCbCr、HSV 和双掩码方案下的候选框位置](docs/comparison.png)
+![人脸候选区域检测结果 1](result/image/result/1737803213310.png)
 
-<details>
-<summary>查看其余 10 张样例</summary>
+![人脸候选区域检测结果 2](result/image/result/1737803221629.png)
 
-![img1、img2、img4、img5、img7 的三种方法对照](docs/comparison-02.png)
+![人脸候选区域检测结果 3](result/image/result/1737803229167.png)
 
-![img8、img9、img10、img12、test 的三种方法对照](docs/comparison-03.png)
+![人脸候选区域检测结果 4](result/image/result/1737803246090.png)
 
-</details>
+![人脸候选区域检测结果 5](result/image/result/1737803253701.png)
 
-图中 `img1` 至 `img6` 的融合结果与旧 `exercise` 结果页引用的六张图一一对应。对照图用于观察框的位置和覆盖范围。历史样例缺少统一标注，暂无准确率或召回率统计。
+![人脸候选区域检测结果 6](result/image/result/1737803261289.png)
 
 ## 处理流程
 
